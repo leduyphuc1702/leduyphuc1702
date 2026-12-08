@@ -11,6 +11,7 @@ Independent researcher (machine learning, learning theory, combinatorics, machin
 All are preprints on Zenodo and have not been peer-reviewed.
 
 **Machine learning**
+- Predicting language-model quality loss on analog in-memory hardware: a Fisher law measured on the served text, a memorisation term, and what an analog drafter must achieve (2026). [doi:10.5281/zenodo.24851690](https://doi.org/10.5281/zenodo.24851690)
 - Certified analog screening: exact language-model decoding and exact vector retrieval with a noisy in-memory pre-filter (2026). [doi:10.5281/zenodo.24912385](https://doi.org/10.5281/zenodo.24912385) (pre-registrations and scored results)
 - Minimal is rare: does gradient descent find the provably minimal number of attention heads? (2026). [doi:10.5281/zenodo.24574803](https://doi.org/10.5281/zenodo.24574803) · [code and data](https://github.com/leduyphuc1702/minimal-heads-trainability)
 
